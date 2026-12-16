@@ -1,6 +1,6 @@
 {
   "phien_ban": "2.0",
   "link": "https://github.com/truongphongdat1311-tech/beapro-treo/releases/download/v2.0/BeAPro_Football_TPDSHOP.VN_v2.0_exe.zip",
-  "sha256": "15160f25ec3ba91c54f6803d5bfd40046d649b08a2074646cd00245c797c8425",
-  "ghi_chu": "• Sửa lỗi app đứng im khi giả lập (ADB) bị kẹt\n• Chạy được giả lập 720p, 900p, 1080p (tỉ lệ 16:9)\n• Cảnh báo khi giả lập không phản hồi\n• Lưu nhật ký và ảnh màn lạ để tìm lỗi"
+  "sha256": "3caac17d7ea0265e57f2b83ffd55204d0b281fd20a3e08fd1dc1acf0df9909b0",
+  "ghi_chu": "• Không còn đứng ở màn xếp hạng Champion\n• Sửa lỗi app đứng im khi giả lập (ADB) bị kẹt\n• Chạy được giả lập 720p, 900p, 1080p (tỉ lệ 16:9)\n• Lưu nhật ký và ảnh màn lạ để tìm lỗi"
 }
