@@ -1,7 +1,6 @@
 {
-  "phien_ban": "2.2",
-  "link": "https://github.com/truongphongdat1311-tech/beapro-treo/releases/download/v2.2/BeAPro_Football_TPDSHOP.VN_v2.2_exe.zip",
-  "sha256": "17d1ef9e9f7217537750e1768fbdb5128de4b12fb33aadc0b3b9c89e0290cf08",
-  "ghi_chu": "• Sửa lỗi trận THUA bị ghi thành HÒA\n• Không còn đứng ở màn xếp hạng Champion\n• Chạy được giả lập 720p, 900p, 1080p (tỉ lệ 16:9)\n• Sửa lỗi app đứng im khi giả lập bị kẹt"
+  "phien_ban": "2.3",
+  "link": "https://github.com/truongphongdat1311-tech/beapro-treo/releases/download/v2.3/BeAPro_Football_TPDSHOP.VN_v2.3_exe.zip",
+  "sha256": "2ba4d7b17b8180d526f15d1b9aaab14f36ed2df2d762b2cf1b18a338877979b9",
+  "ghi_chu": "• Thêm báo về Telegram: biết khi tool dừng, giả lập treo, game thoát và kết quả từng trận (nút Telegram)"
 }
-
