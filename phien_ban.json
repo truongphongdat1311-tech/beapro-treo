@@ -1,5 +1,6 @@
 {
-  "phien_ban": "1.6",
-  "link": "https://github.com/truongphongdat1311-tech/beapro-treo/releases/tag/v1.6",
-  "ghi_chu": "Tự mở game, tự đăng nhập bằng tài khoản game đã nhớ và tự vào Hạng HLV."
+  "phien_ban": "1.9",
+  "link": "https://github.com/truongphongdat1311-tech/beapro-treo/releases/download/v1.9/BeAPro_Football_TPDSHOP.VN_v1.9_exe.zip",
+  "sha256": "f00e605481626a28dfb7c91cfa66005b48c5d8c48cf28352bcee30556360eada",
+  "ghi_chu": "• Không còn đứng ở cuối trận\n• Tự đóng bảng quảng cáo bằng dấu X\n• Lịch sử thắng thua cập nhật đúng\n• Tự nối lại khi giả lập rớt kết nối\n• Từ bản này app tự cập nhật"
 }
