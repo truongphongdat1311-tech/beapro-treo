@@ -1,6 +1,6 @@
 {
-  "phien_ban": "2.3",
-  "link": "https://github.com/truongphongdat1311-tech/beapro-treo/releases/download/v2.3/BeAPro_Football_TPDSHOP.VN_v2.3_exe.zip",
-  "sha256": "2ba4d7b17b8180d526f15d1b9aaab14f36ed2df2d762b2cf1b18a338877979b9",
-  "ghi_chu": "• Thêm báo về Telegram: biết khi tool dừng, giả lập treo, game thoát và kết quả từng trận (nút Telegram)"
+  "phien_ban": "2.4",
+  "link": "https://github.com/truongphongdat1311-tech/beapro-treo/releases/download/v2.4/BeAPro_Football_TPDSHOP.VN_v2.4_exe.zip",
+  "sha256": "f906cf67f72366c421cc5e875d5fa89535b7df05aee6dc06bc53e87dc0c30cdf",
+  "ghi_chu": "• Không còn đứng ở màn Thông số khi game bắt Chờ bỏ qua\n• Sửa lỗi trận thua không được đếm"
 }
