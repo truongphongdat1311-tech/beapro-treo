@@ -1,7 +1,7 @@
 {
-  "phien_ban": "2.6",
-  "link": "https://github.com/truongphongdat1311-tech/beapro-treo/releases/download/v2.6/BeAPro_Football_TPDSHOP.VN_v2.6_exe.zip",
-  "sha256": "72786daa91587ec67a1af3546223442ba8b48b592c2143e6e8cf9fdb27dc376b",
-  "ghi_chu": "• Tính điểm xếp hạng mỗi trận và tổng điểm lượt chạy (cột Điểm trong Lịch sử)\n• Điều khiển từ xa qua Telegram: /trangthai /anh /dung /batdau\n• Bấm nhanh hơn\n• Chạy được ở nhiều độ phân giải giả lập (720p, 900p, 1080p...) không bị đứng\n• Có phần liên hệ Zalo/shop, gọn giao diện\n• Bản cũ cần cập nhật lên bản này mới tiếp tục dùng được",
-  "toi_thieu": "2.6"
+  "phien_ban": "2.7",
+  "link": "https://github.com/truongphongdat1311-tech/beapro-treo/releases/download/v2.7/BeAPro_Football_TPDSHOP.VN_v2.7_exe.zip",
+  "sha256": "463dab57a00aa235fa4f86d7b57cbee868f4dead98ecda3fa725a6b239b5ed22",
+  "ghi_chu": "• Sửa lỗi trận HÒA bị tính THUA ở giả lập 1080p (nhận ra bảng HÒA, đọc đúng tỉ số 0-0)\n• Đọc điểm xếp hạng chính xác hơn: đọc từ ảnh gốc, đủ 10 chữ số, không chắc thì bỏ chứ không ghi sai\n• Bản 2.6 trở xuống cần cập nhật lên bản này",
+  "toi_thieu": "2.7"
 }
