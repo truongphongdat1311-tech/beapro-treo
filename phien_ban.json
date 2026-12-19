@@ -1,7 +1,7 @@
 {
-  "phien_ban": "2.7",
-  "link": "https://github.com/truongphongdat1311-tech/beapro-treo/releases/download/v2.7/BeAPro_Football_TPDSHOP.VN_v2.7_exe.zip",
-  "sha256": "463dab57a00aa235fa4f86d7b57cbee868f4dead98ecda3fa725a6b239b5ed22",
-  "ghi_chu": "• Sửa lỗi trận HÒA bị tính THUA ở giả lập 1080p (nhận ra bảng HÒA, đọc đúng tỉ số 0-0)\n• Đọc điểm xếp hạng chính xác hơn: đọc từ ảnh gốc, đủ 10 chữ số, không chắc thì bỏ chứ không ghi sai\n• Bản 2.6 trở xuống cần cập nhật lên bản này",
-  "toi_thieu": "2.7"
+  "phien_ban": "2.8",
+  "link": "https://github.com/truongphongdat1311-tech/beapro-treo/releases/download/v2.8/BeAPro_Football_TPDSHOP.VN_v2.8_exe.zip",
+  "sha256": "c0998d3eb056323f93e3141bd5bc4bf6b730786edac7a4c0ea1e974685aa2761",
+  "ghi_chu": "• Không còn hộp hỏi nhập điểm: điểm lấy từ số xếp hạng ở sảnh trước và sau trận\n• Sửa lỗi đôi khi đếm trận ảo khi đang đá, làm ghi sai thắng - hòa - thua\n• Bản cũ hơn cần cập nhật lên bản này",
+  "toi_thieu": "2.8"
 }
