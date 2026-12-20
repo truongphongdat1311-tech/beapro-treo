@@ -1,7 +1,7 @@
 {
-  "phien_ban": "2.8",
-  "link": "https://github.com/truongphongdat1311-tech/beapro-treo/releases/download/v2.8/BeAPro_Football_TPDSHOP.VN_v2.8_exe.zip",
-  "sha256": "c0998d3eb056323f93e3141bd5bc4bf6b730786edac7a4c0ea1e974685aa2761",
-  "ghi_chu": "• Không còn hộp hỏi nhập điểm: điểm lấy từ số xếp hạng ở sảnh trước và sau trận\n• Sửa lỗi đôi khi đếm trận ảo khi đang đá, làm ghi sai thắng - hòa - thua\n• Bản cũ hơn cần cập nhật lên bản này",
-  "toi_thieu": "2.8"
+  "phien_ban": "2.9",
+  "link": "https://github.com/truongphongdat1311-tech/beapro-treo/releases/download/v2.9/BeAPro_Football_TPDSHOP.VN_v2.9_exe.zip",
+  "sha256": "4de32f723b6c134eb09233bd5416582f99540d3ca361603bae050a8b65936089",
+  "ghi_chu": "• Thêm đăng nhập bằng Facebook (tick ô trong app, dùng Facebook đã đăng nhập sẵn trong giả lập)\n• Tự đóng bảng nhắc xác thực số điện thoại\n• Bản cũ hơn cần cập nhật lên bản này",
+  "toi_thieu": "2.9"
 }
