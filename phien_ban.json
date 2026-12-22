@@ -1,7 +1,7 @@
 {
-  "phien_ban": "2.9",
-  "link": "https://github.com/truongphongdat1311-tech/beapro-treo/releases/download/v2.9/BeAPro_Football_TPDSHOP.VN_v2.9_exe.zip",
-  "sha256": "4de32f723b6c134eb09233bd5416582f99540d3ca361603bae050a8b65936089",
-  "ghi_chu": "• Thêm đăng nhập bằng Facebook (tick ô trong app, dùng Facebook đã đăng nhập sẵn trong giả lập)\n• Tự đóng bảng nhắc xác thực số điện thoại\n• Bản cũ hơn cần cập nhật lên bản này",
-  "toi_thieu": "2.9"
+  "phien_ban": "3.0",
+  "link": "https://github.com/truongphongdat1311-tech/beapro-treo/releases/download/v3.0/BeAPro_Football_TPDSHOP.VN_v3.0_exe.zip",
+  "sha256": "ec43a485f4395b91a25fb7870a1e309078dc533da74b0aff7f796000b0a50403",
+  "ghi_chu": "• Sửa lỗi không tự đăng nhập ở giả lập khác 960x540\n• Bị trừ điểm thấy ngay; Lịch sử có từng trận\n• Đang treo thì máy không tự ngủ; thêm ô tắt máy khi treo xong\n• Bản cũ hơn cần cập nhật lên bản này",
+  "toi_thieu": "3.0"
 }
