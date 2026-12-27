@@ -1,7 +1,7 @@
 {
-  "phien_ban": "3.0",
-  "link": "https://github.com/truongphongdat1311-tech/beapro-treo/releases/download/v3.0/BeAPro_Football_TPDSHOP.VN_v3.0_exe.zip",
-  "sha256": "ec43a485f4395b91a25fb7870a1e309078dc533da74b0aff7f796000b0a50403",
-  "ghi_chu": "• Sửa lỗi không tự đăng nhập ở giả lập khác 960x540\n• Bị trừ điểm thấy ngay; Lịch sử có từng trận\n• Đang treo thì máy không tự ngủ; thêm ô tắt máy khi treo xong\n• Bản cũ hơn cần cập nhật lên bản này",
-  "toi_thieu": "3.0"
+  "phien_ban": "3.2",
+  "link": "https://github.com/truongphongdat1311-tech/beapro-treo/releases/download/v3.2/BeAPro_Football_TPDSHOP.VN_v3.2_exe.zip",
+  "sha256": "0d9e7e0a04436ceb6b051757fafc367a490c2747eaec9562b175cacdaf563c78",
+  "ghi_chu": "• Sửa lỗi dừng với dòng \"ADB lỗi: args...\" khi tự mở game\n• Thêm nút Báo lỗi: tạo sẵn file gửi shop khi cần hỗ trợ\n• Tra cứu, xếp hạng cầu thủ, xây dựng đội hình, mở thẻ mô phỏng: tpdbeaprofootball.com\n• Bỏ nút Cập nhật: mở app là tự kiểm tra bản mới\n• Treo lâu ổn hơn: hết giờ thì đá xong trận mới dừng, qua mùa mới không báo nhầm bị trừ điểm\n• Bản cũ hơn cần cập nhật lên bản này",
+  "toi_thieu": "3.2"
 }
