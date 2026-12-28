@@ -1,7 +1,7 @@
 {
-  "phien_ban": "3.2",
-  "link": "https://github.com/truongphongdat1311-tech/beapro-treo/releases/download/v3.2/BeAPro_Football_TPDSHOP.VN_v3.2_exe.zip",
-  "sha256": "0d9e7e0a04436ceb6b051757fafc367a490c2747eaec9562b175cacdaf563c78",
-  "ghi_chu": "• Sửa lỗi dừng với dòng \"ADB lỗi: args...\" khi tự mở game\n• Thêm nút Báo lỗi: tạo sẵn file gửi shop khi cần hỗ trợ\n• Tra cứu, xếp hạng cầu thủ, xây dựng đội hình, mở thẻ mô phỏng: tpdbeaprofootball.com\n• Bỏ nút Cập nhật: mở app là tự kiểm tra bản mới\n• Treo lâu ổn hơn: hết giờ thì đá xong trận mới dừng, qua mùa mới không báo nhầm bị trừ điểm\n• Bản cũ hơn cần cập nhật lên bản này",
-  "toi_thieu": "3.2"
+  "phien_ban": "3.3",
+  "link": "https://github.com/truongphongdat1311-tech/beapro-treo/releases/download/v3.3/BeAPro_Football_TPDSHOP.VN_v3.3_exe.zip",
+  "sha256": "69585efbf3439135206382890fe74e40e22026afaa60b438316b8c676115b413",
+  "ghi_chu": "• Mới: nhập key VIP để treo nhiều giả lập cùng lúc, mỗi giả lập một dòng riêng\n• Key VIP có thêm: tự mở thẻ trong Túi, tự sa thải cầu thủ theo nhóm chỉ số\n• Tự mở LDPlayer: giả lập đang tắt chỉ cần tick rồi bấm Bắt đầu\n• Không có key vẫn dùng miễn phí 1 giả lập như trước\n• Giao diện mới, lịch sử và cài đặt cũ được giữ nguyên\n• Mua key VIP: Zalo 038.221.3338\n• Bản cũ hơn bắt buộc cập nhật lên bản này",
+  "toi_thieu": "3.3"
 }
