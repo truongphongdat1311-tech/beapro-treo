@@ -1,7 +1,7 @@
 {
-  "phien_ban": "3.4",
-  "link": "https://github.com/truongphongdat1311-tech/beapro-treo/releases/download/v3.4/BeAPro_Football_TPDSHOP.VN_v3.4_exe.zip",
-  "sha256": "126a232442714a69c702f804676a95ecd5d25fb5b7294c82f5288e37d5e5a319",
-  "ghi_chu": "• Bảo mật key VIP tốt hơn: chống máy chủ giả và chống dùng chung key\n• Khách có key không cần nhập lại, chỉ cần có mạng lúc mở app lần đầu\n• Tự mở LDPlayer, treo miễn phí 1 giả lập như trước\n• Mua key VIP: Zalo 038.221.3338\n• Bản cũ hơn bắt buộc cập nhật lên bản này",
-  "toi_thieu": "3.4"
+  "phien_ban": "3.5",
+  "link": "https://github.com/truongphongdat1311-tech/beapro-treo/releases/download/v3.5/BeAPro_Football_TPDSHOP.VN_v3.5_exe.zip",
+  "sha256": "7cffe8e74480ffab64aeafef45255ef9a23e4480b6bac0a8e594483892fe1e71",
+  "ghi_chu": "• File .exe giờ biên dịch thật ra mã máy (Nuitka) thay vì chỉ đóng gói bytecode, khó dịch ngược/chia sẻ lậu hơn hẳn\n• Ngừng phát hành bản mã nguồn .py trần của các bản trước\n• Không đổi gì về cách treo máy hay cách dùng key VIP\n• Mua key VIP: Zalo 038.221.3338\n• Bản cũ hơn bắt buộc cập nhật lên bản này",
+  "toi_thieu": "3.5"
 }
